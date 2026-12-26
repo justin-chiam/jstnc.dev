@@ -58,10 +58,29 @@ h1 {
   color: var(--muted);
 }
 
-.bio { margin: 1em 0 0; }
+.bio { margin: 0; }
 .links { margin: 0 0 1em; }
 
 .links p { margin: 0; }
+
+.social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 0;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
 
 .bio .line { display: block; }
 
